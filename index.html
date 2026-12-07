@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#111111">
 <meta name="description" content="STYLO Kandi — ছেলেদের জামা, টি-শার্ট, শার্ট, জিন্স, প্যান্ট, জুতো ও ফ্যাশন অ্যাক্সেসরিজ। দাম কম, মান সেরা।">
 <title>STYLO | ছেলেদের ফ্যাশন, পোশাক ও জুতো — কান্দি</title>
+<link rel="icon" type="image/png" href="assets/stylo-logo.png">
+<link rel="apple-touch-icon" href="assets/stylo-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -62,7 +64,9 @@ img{display:block;max-width:100%}
 .brandmark img{
   width:52px;
   height:52px;
-  object-fit:contain;
+  border-radius:50%;
+  object-fit:cover;
+  box-shadow:0 4px 12px rgba(0,0,0,.14);
   transition:transform .45s cubic-bezier(.2,.8,.2,1);
 }
 .brandmark:hover img{transform:rotateY(22deg) rotateX(8deg) scale(1.06)}
@@ -274,16 +278,17 @@ img{display:block;max-width:100%}
   position:absolute;
   top:-18px;
   left:-22px;
-  width:72px;
-  height:72px;
+  width:74px;
+  height:74px;
   border-radius:50%;
   background:#f5f0e7;
-  padding:5px;
+  padding:0;
+  overflow:hidden;
   box-shadow:0 16px 32px rgba(0,0,0,.5), 0 0 0 3px rgba(223,255,0,.55);
   transform:translateZ(58px);
   animation:coinSpin 9s linear infinite;
 }
-.hero-coin img{width:100%;height:100%;object-fit:contain}
+.hero-coin img{width:100%;height:100%;object-fit:cover;border-radius:50%}
 .photo-tag{
   position:absolute;
   z-index:3;
@@ -886,7 +891,7 @@ img{display:block;max-width:100%}
   <div class="wrap">
     <div class="headrow">
       <a class="brand brandmark" href="#home" aria-label="STYLO Home">
-        <img src="assets/stylo-logo.svg" alt="STYLO monogram logo">
+        <img src="assets/stylo-logo.png" alt="STYLO monogram logo">
         <span>STYLO<small>KANDI · MURSHIDABAD</small></span>
       </a>
       <form class="search" id="searchForm" role="search">
@@ -941,7 +946,7 @@ img{display:block;max-width:100%}
         <div class="hero-card-main">
           <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1200&q=85" alt="আধুনিক ফ্যাশন পোশাক" fetchpriority="high">
         </div>
-        <div class="hero-coin"><img src="assets/stylo-logo.svg" alt="STYLO 3D emblem"></div>
+        <div class="hero-coin"><img src="assets/stylo-logo.png" alt="STYLO 3D emblem"></div>
         <div class="hero-float-pill">3D INTERACTIVE LOOK</div>
         <div class="photo-tag">STYLO · EVERYDAY STYLE</div>
       </div>
@@ -1041,7 +1046,7 @@ img{display:block;max-width:100%}
 <footer class="footer">
   <div class="wrap footrow">
     <div>
-      <a class="brand brandmark" href="#home"><img src="assets/stylo-logo.svg" alt="STYLO monogram logo"><span>STYLO<small>KANDI · MURSHIDABAD</small></span></a>
+      <a class="brand brandmark" href="#home"><img src="assets/stylo-logo.png" alt="STYLO monogram logo"><span>STYLO<small>KANDI · MURSHIDABAD</small></span></a>
       <p>দাম কম, মান সেরা · রূপপুর তিন সাঁকো মোড়, কান্দি</p>
     </div>
     <div class="footlinks">
